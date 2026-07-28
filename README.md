@@ -2,85 +2,143 @@
 
 ## 📌 Project Overview
 
-This project analyzes the Netflix dataset using SQL to solve real-world business problems. It demonstrates data analysis skills by answering business questions with SQL queries.
+This project focuses on solving real-world business problems using the Netflix dataset and PostgreSQL. The analysis demonstrates how SQL can be used to extract meaningful insights from raw data by applying advanced querying techniques.
+
+The project covers business scenarios such as content distribution, country-wise analysis, genre trends, actor analysis, and content classification.
 
 ---
 
-## 🎯 Objectives
+## 🎯 Project Objectives
 
 - Analyze Netflix content using SQL.
 - Solve real-world business problems.
-- Practice advanced SQL concepts.
-- Generate business insights from the dataset.
+- Extract meaningful business insights from raw data.
+- Practice advanced SQL concepts used in Data Analytics.
 
 ---
 
-## 🛠 Tools Used
+## 🛠️ Tools & Technologies
 
 - PostgreSQL
 - SQL
+- Git & GitHub
 - CSV Dataset
-- GitHub
 
 ---
 
-## 📂 Dataset
+## 📂 Dataset Information
 
-The dataset contains information about Netflix movies and TV shows, including:
+The dataset contains Netflix Movies and TV Shows with the following attributes:
 
+- Show ID
+- Type (Movie / TV Show)
 - Title
-- Type
 - Director
+- Cast
 - Country
+- Date Added
 - Release Year
 - Rating
 - Duration
 - Genre
+- Description
 
 ---
 
-## 📚 SQL Concepts Used
+## 🧠 SQL Concepts Used
 
 - SELECT
 - WHERE
 - GROUP BY
 - ORDER BY
-- CASE WHEN
 - Aggregate Functions
-- JOINS
-- CTE (Common Table Expressions)
-- Window Functions
+- CASE WHEN
+- Common Table Expressions (CTEs)
 - Subqueries
+- Window Functions
+- String Functions
+- STRING_TO_ARRAY()
+- UNNEST()
+- SPLIT_PART()
+- EXTRACT()
+- INTERVAL
+- ILIKE
+- CROSS JOIN LATERAL
 
 ---
 
-## ❓ Business Questions Solved
+## 📊 Business Questions Solved
 
-- Total Movies vs TV Shows
-- Most Common Rating
-- Content Released Each Year
-- Top Countries Producing Content
-- Longest Movie
-- Most Popular Genres
-- Director Analysis
-- Duration Analysis
-- Year-wise Content Growth
+✔ Count Movies vs TV Shows
+
+✔ Find the most common rating for each content type
+
+✔ List movies released in a specific year
+
+✔ Identify the Top 5 countries with the highest Netflix content
+
+✔ Find the longest movie available on Netflix
+
+✔ Find content added in the last five years
+
+✔ Find all content directed by Rajiv Chilaka
+
+✔ List TV Shows with more than five seasons
+
+✔ Count content available in each genre
+
+✔ Analyze yearly Netflix content added in India
+
+✔ List all Documentary Movies
+
+✔ Find content without a director
+
+✔ Find Salman Khan movies released in the last ten years
+
+✔ Find the Top 10 actors appearing in Indian Netflix content
+
+✔ Categorize content as Good or Bad using description keywords
 
 ---
 
-## 💡 Key Learnings
+## 💡 Key Insights
 
-- Writing efficient SQL queries
-- Solving business problems with SQL
-- Data aggregation and filtering
-- Analytical thinking
+- Movies represent the majority of Netflix content.
+- A few countries contribute most of the available content.
+- Drama and International Movies are among the most common genres.
+- SQL string functions make it easier to analyze multi-value columns.
+- PostgreSQL can efficiently solve real-world business problems using analytical SQL queries.
 
 ---
 
-## 📁 Files Included
+## 🚀 Skills Demonstrated
 
-- Netflix_solve_business_problems.sql
-- netflix_titles.csv
+- Business Problem Solving
+- SQL Query Writing
+- Data Analysis
+- Data Aggregation
+- String Manipulation
+- Data Exploration
+- Analytical Thinking
+- PostgreSQL
+
+---
+
+## 📁 Repository Structure
+
+```
+Netflix-SQL-Business-Analysis
+│
+├── README.md
+├── Netflix_solve_business_problems.sql
+└── netflix_titles.csv
+```
+
+---
+
+## 🎯 Project Outcome
+
+This project demonstrates the practical use of SQL for solving business problems using real-world data. It highlights data analysis, query writing, and insight generation skills that are essential for a Data Analyst role.
 
 ---
 
@@ -90,8 +148,12 @@ The dataset contains information about Netflix movies and TV shows, including:
 
 Aspiring Data Analyst
 
-LinkedIn:
-https://www.linkedin.com/in/sachin-kargeti-172435350/
+📧 Email: sachinkargeti20@gmail.com
 
-GitHub:
-https://github.com/sachin01085232
+💼 LinkedIn: https://www.linkedin.com/in/sachin-kargeti-172435350/
+
+🐙 GitHub: https://github.com/sachin01085232
+
+---
+
+⭐ If you found this project helpful, feel free to star this repository.
